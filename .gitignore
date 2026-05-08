@@ -1,0 +1,25 @@
+# --- secrets / env ---
+.env
+
+# --- python ---
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# --- runtime artifacts ---
+logs/
+drop/pending/*
+drop/processed/*
+!drop/pending/.gitkeep
+!drop/processed/.gitkeep
+
+# --- editor / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Claude Code local settings ---
+.claude/
